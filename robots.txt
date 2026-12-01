@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://draalanafaria.com.br/sitemap.xml
